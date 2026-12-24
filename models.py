@@ -1,6 +1,6 @@
 from sqlalchemy import Column, Integer, String, ForeignKey
 from sqlalchemy.orm import relationship
-from project_management.database import Base
+from database import Base
 
 
 employee_project = Table(
